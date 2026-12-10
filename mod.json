@@ -1,0 +1,14 @@
+{
+  "id": "nuclearnightmare-community.bunker",
+  "name": "Bunker",
+  "displayName": "Bunker",
+  "description": "A new map: a 1980s Greenland research station with a secret beneath it. Four buildings, two helipads and a bunker below the main building, built from the game's own pieces.",
+  "categories": ["maps"],
+  "version": "0.1.0",
+  "scope": "both",
+  "game": { "version": "V8.3.5", "build": "27253792", "unverified": "allow" },
+  "ue4ss": "v3.0.1-1181-g83330635",
+  "dependsOn": [ { "id": "nuclearnightmare-community.nucleus", "version": "^0.53.0" } ],
+  "map": { "level": "/Game/Mods/Bunker/Maps/L_BunkerOne", "name": "Bunker", "region": "Greenland", "credits": "CREDITS.md" },
+  "license": "All rights reserved"
+}

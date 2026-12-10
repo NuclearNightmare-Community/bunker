@@ -1,0 +1,7 @@
+# Worktrees (all work happens in one, then merges to main)
+.worktrees/
+# Build output and logs
+build/
+*.log
+# The cooked pak is attached to the GitHub release, never committed
+*.pak
