@@ -4,7 +4,7 @@
   "displayName": "Bunker",
   "description": "A new map: a 1980s Greenland research station with a secret beneath it. Four buildings, two helipads and a bunker below the main building, built from the game's own pieces.",
   "categories": ["maps"],
-  "version": "0.1.1",
+  "version": "0.2.0",
   "scope": "both",
   "game": { "version": "V8.3.6", "build": "27286658", "unverified": "allow" },
   "ue4ss": "v3.0.1-1181-g83330635",
