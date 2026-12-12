@@ -1,6 +1,6 @@
 # Bunker: credits
 
-**Map:** Chris Waltrip. Design, layout, generator scripts and design notes are our own work.
+**Map:** Saxyhacker and Lily Graywolf. Design, layout, generator scripts and design notes are our own work.
 
 **License:** All rights reserved. Install and play it through the mod tools; please don't re-share, change or reuse
 it without asking. This covers only our own work.
